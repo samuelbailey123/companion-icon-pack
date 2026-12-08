@@ -1,0 +1,2 @@
+* :: gitleaks git --config .gitleaks.toml --redact --no-banner --exit-code 1 .
+src/* test/* preview/* icons/* package.json package-lock.json :: npm ci --silent && npm test && npm run build && git diff --exit-code -- icons/svg
